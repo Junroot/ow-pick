@@ -71,16 +71,61 @@ function lowSampleOf(result, tier) {
   return result?.rankings?.[tier]?.lowSample ?? [];
 }
 
-export function myPicks(result, tiers) {
+/**
+ * 등록한 역할마다 1~3위. mapId(고른 전장)가 있고 그 전장의 순위가 있으면 1~3위는 그 전장 기준이고,
+ * 같은 등급의 모든 전장 1위(overallTop)가 함께 붙는다. 전장 순위 항목에는 이름이 없어 모든 전장 순위에서 찾는다.
+ */
+export function myPicks(result, tiers, mapId = null) {
+  const byMap = mapId ? result?.mapRankings?.[mapId] : null;
   return ROLES.filter((role) => tiers[role]).map((role) => {
     const tier = tiers[role];
+    const overall = (roleResult(result, tier, role)?.ranked ?? []).slice(0, 3);
+    const pick = { role, tier, lowSample: lowSampleOf(result, tier), heroes: overall };
+    if (!byMap) return pick;
+    const names = heroNames(result, tier);
     return {
-      role,
-      tier,
-      lowSample: lowSampleOf(result, tier),
-      heroes: (roleResult(result, tier, role)?.ranked ?? []).slice(0, 3),
+      ...pick,
+      map: mapId,
+      heroes: (byMap[tier]?.[role] ?? []).slice(0, 3).map((entry, i) => ({
+        ...entry,
+        name: names[entry.heroId] ?? entry.heroId,
+        rank: i + 1,
+      })),
+      overallTop: overall[0] ?? null,
     };
   });
+}
+
+function heroNames(result, tier) {
+  const names = {};
+  for (const role of ROLES) {
+    const data = roleResult(result, tier, role);
+    for (const hero of [...(data?.ranked ?? []), ...(data?.lowPick ?? [])]) names[hero.heroId] = hero.name;
+  }
+  return names;
+}
+
+/** 전장 고르기에 쓸 전장 유형별 목록. 전장별 순위가 없으면 빈 배열이고, 이때 전장 고르기를 숨긴다. */
+export function mapGroups(result) {
+  const byMap = result?.mapRankings;
+  if (!byMap || typeof byMap !== "object") return [];
+  return (result?.maps ?? [])
+    .map((mode) => ({ id: mode.id, name: mode.name, maps: (mode.maps ?? []).filter((map) => byMap[map.id]) }))
+    .filter((mode) => mode.maps.length > 0);
+}
+
+export function mapName(result, mapId) {
+  for (const mode of result?.maps ?? []) {
+    const found = (mode.maps ?? []).find((map) => map.id === mapId);
+    if (found) return found.name;
+  }
+  return null;
+}
+
+/** 전장별 숫자의 날짜와, 오늘 전장별 갱신에 실패했는지. */
+export function mapStatusView(result) {
+  const status = result?.mapStatus ?? {};
+  return { date: shortDate(status.date), failed: status.failed === true };
 }
 
 export function topTable(result) {

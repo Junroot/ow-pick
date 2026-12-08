@@ -240,6 +240,30 @@ select:hover { border-color: var(--line-strong); }
 .note { margin-top: 10px; font-size: 13px; }
 .note.warn { color: var(--warn-fg); }
 
+/* 내 픽의 전장 고르기 */
+#mine-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; min-width: 0; }
+.map-toggle { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; }
+.map-toggle .map-label { color: var(--muted); font-weight: 600; }
+.map-toggle .map-current { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.map-toggle.chosen { border-color: var(--accent); }
+.map-toggle .caret { color: var(--muted); font-size: 11px; }
+.map-picker {
+  --role: var(--accent);
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+}
+.map-picker .group-name { margin-bottom: 6px; color: var(--muted); }
+.map-picker .chip { background: var(--surface-3); }
+.map-picker .chip[aria-pressed="true"] { background: var(--accent); }
+.map-notice { margin: 0 0 12px; }
+.overall-top { margin-top: 6px; padding-left: 4px; font-size: 13px; color: var(--muted); }
+.overall-top strong { color: var(--fg); font-weight: 700; }
+
 /* 카운터 찾기 */
 .enemy-group + .enemy-group { margin-top: 10px; }
 .group-name { margin-bottom: 6px; color: var(--role); font-size: 13px; font-weight: 800; }

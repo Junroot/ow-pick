@@ -3,10 +3,10 @@
  "date": "2026-12-09",
  "updatedAt": "2026-12-08T18:09:23Z",
  "status": {
-  "failed": false,
-  "checkedAt": "2026-12-08T18:09:23Z",
+  "failed": true,
+  "checkedAt": "2026-12-08T19:23:56Z",
   "lastSuccessAt": "2026-12-08T18:09:23Z",
-  "failedStage": null
+  "failedStage": "collect"
  },
  "unchanged": false,
  "patch": {

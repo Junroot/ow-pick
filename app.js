@@ -7,6 +7,9 @@ import {
   chooseTiers,
   counterView,
   enemyGroups,
+  mapGroups,
+  mapName,
+  mapStatusView,
   myLink,
   myPicks,
   rankingView,
@@ -59,6 +62,8 @@ const state = {
   editing: false,
   saveFailed: false,
   enemy: null,
+  map: null, // 내 픽에서 고른 전장. 판마다 바뀌므로 저장하지 않고 내 링크에도 넣지 않는다
+  mapOpen: false,
 };
 
 function lowSampleText(reasons) {
@@ -188,7 +193,11 @@ function pickCard(pick) {
       h("span", { class: "role-name" }, ROLE_LABELS[pick.role]),
       h("span", { class: "tier" }, TIER_LABELS[pick.tier]),
       lowSampleBadge(pick.lowSample),
-      h("button", { class: "link-btn more", type: "button", onclick: () => openRanking(pick.tier, pick.role) }, "전체 순위"),
+      h(
+        "button",
+        { class: "link-btn more", type: "button", onclick: () => openRanking(pick.tier, pick.role) },
+        pick.map ? "모든 전장 순위" : "전체 순위",
+      ),
     ),
     pick.heroes.length
       ? h(
@@ -209,7 +218,74 @@ function pickCard(pick) {
             ),
           ),
         )
-      : h("p", { class: "empty" }, "이 등급 결과가 아직 없어요"),
+      : h("p", { class: "empty" }, pick.map ? "이 전장 결과가 아직 없어요" : "이 등급 결과가 아직 없어요"),
+    pick.map
+      ? h(
+          "p",
+          { class: "overall-top" },
+          "모든 전장 1위 ",
+          pick.overallTop ? [h("strong", {}, pick.overallTop.name), ` ${pct(pick.overallTop.winRate)}`] : "없음",
+        )
+      : null,
+  );
+}
+
+/* 내 픽의 전장 고르기 */
+
+function chooseMap(mapId) {
+  state.map = mapId;
+  state.mapOpen = false;
+  renderMine();
+}
+
+function mapToggle() {
+  const name = state.map ? mapName(state.result, state.map) : "모든 전장";
+  return h(
+    "button",
+    {
+      class: state.map ? "btn secondary small map-toggle chosen" : "btn secondary small map-toggle",
+      type: "button",
+      "aria-expanded": String(state.mapOpen),
+      "aria-controls": "map-picker",
+      onclick: () => {
+        state.mapOpen = !state.mapOpen;
+        renderMine();
+      },
+    },
+    h("span", { class: "map-label" }, "전장"),
+    h("span", { class: "map-current" }, name),
+    h("span", { class: "caret", "aria-hidden": "true" }, state.mapOpen ? "▴" : "▾"),
+  );
+}
+
+function mapPicker(groups) {
+  const chip = (mapId, label) =>
+    h("button", { class: "chip", type: "button", "aria-pressed": String(state.map === mapId), onclick: () => chooseMap(mapId) }, label);
+  return h(
+    "div",
+    { class: "map-picker", id: "map-picker" },
+    h("div", { class: "chips" }, chip(null, "모든 전장")),
+    groups.map((mode) =>
+      h(
+        "div",
+        { class: "map-group" },
+        h("h3", { class: "group-name" }, mode.name),
+        h("div", { class: "chips" }, mode.maps.map((map) => chip(map.id, map.name))),
+      ),
+    ),
+  );
+}
+
+function mapNotice() {
+  if (!state.map) return null;
+  const view = mapStatusView(state.result);
+  if (!view.failed) return null;
+  return h(
+    "p",
+    { class: "note warn map-notice" },
+    view.date
+      ? `오늘 전장별 숫자를 갱신하지 못해 ${view.date} 전장별 숫자를 보여주고 있어요.`
+      : "오늘 전장별 숫자를 갱신하지 못했어요.",
   );
 }
 
@@ -244,7 +320,16 @@ function renderMine() {
   if (state.editing || (!state.fromLink && Object.keys(state.tiers).length === 0)) {
     parts.push(tierEditor());
   } else {
-    parts.push(...myPicks(state.result, state.tiers).map(pickCard));
+    const groups = mapGroups(state.result);
+    if (!groups.some((mode) => mode.maps.some((map) => map.id === state.map))) state.map = null;
+    if (groups.length) {
+      actions.append(mapToggle());
+      if (state.mapOpen) parts.push(mapPicker(groups));
+    } else {
+      state.mapOpen = false;
+    }
+    parts.push(mapNotice());
+    parts.push(...myPicks(state.result, state.tiers, state.map).map(pickCard));
     if (!state.fromLink) {
       actions.append(
         h("button", { class: "btn ghost small", type: "button", onclick: () => { state.editing = true; renderMine(); } }, "티어 바꾸기"),
@@ -311,7 +396,7 @@ function renderCounterResult() {
 
 function selectEnemy(heroId) {
   state.enemy = heroId;
-  for (const chip of document.querySelectorAll(".chip")) {
+  for (const chip of document.querySelectorAll("#enemy-list .chip")) {
     chip.setAttribute("aria-pressed", String(chip.dataset.hero === heroId));
   }
   renderCounterResult();
