@@ -1,0 +1,3005 @@
+{
+ "lastChangedPatch": {
+  "newsNo": 874,
+  "title": "오버워치 패치 노트 – 2026년 12월 4일",
+  "date": "2026-12-04"
+ },
+ "heroes": {
+  "genji": {
+   "name": "겐지",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/genji",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "구르기 기동성으로 겐지를 쫓고 파일드라이버로 띄워 아군 화력에 노출시킵니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "테슬라 캐논은 튕겨내기에 막히지 않아 날렵한 겐지를 끝까지 지져 잡습니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽과 방벽 씌우기로 질풍참과 용검 진입을 받아내고 에너지를 채웁니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 겐지를 벽에 박고 빠르게 체력을 깎아 압박합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "anran",
+      "reason": "근거리 교전 화력이 높아 파고드는 겐지와의 1대1 맞대결에서 우위를 가집니다"
+     },
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기 광선은 튕겨내기가 안 돼 근접한 겐지를 빠르게 녹여 버립니다"
+     },
+     {
+      "hero": "mei",
+      "reason": "냉각총 둔화와 급속 빙결로 겐지 진입을 버티고 빙벽으로 퇴로를 차단합니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "광선 집중은 튕겨내기에 막히지 않아 체력이 깎인 겐지를 확실히 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀는 조준 없이 들러붙어 튕겨내기도 안 돼 겐지를 끈질기게 잡습니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방패 밀쳐내기와 도리깨 투척으로 겐지를 밀어내고 방벽으로 질풍참을 막습니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 근접 화력과 치유 태양석 회복으로 다이브하는 겐지를 받아칩니다"
+     }
+    ]
+   }
+  },
+  "domina": {
+   "name": "도미나",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/domina",
+   "counters": {
+    "tank": [
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 포킹을 막고 돌진과 화염 강타로 근접 압박에서 이깁니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 투사체를 지우고 부스터로 붙어서 계속 괴롭힙니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "키네틱 손아귀로 피해를 흡수하고 강착으로 진입을 끊어 냅니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 형태로 방벽을 무시하듯 두드리고 탐식의 소용돌이로 묶습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기 충전 빔이 방벽과 탱커를 녹이며 1대1에서 유리합니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "설정: 강습의 높은 지속 화력으로 탱커 체력과 방벽을 빠르게 깎습니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "헬파이어 샷건 근접 화력이 강하고 망령화로 위험을 피해 갑니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "ana",
+      "reason": "생체 수류탄으로 회복을 막고 수면총으로 진입과 궁극기를 끊습니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "생명의 손길로 붙잡힌 아군을 빼내고 연꽃 단상으로 각을 비틉니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "공격력 증폭으로 아군 딜러 화력을 올려 탱커를 빨리 녹이게 돕습니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 받는 피해를 늘려 팀 전체가 탱커를 빨리 잡습니다"
+     }
+    ]
+   }
+  },
+  "doctrine": {
+   "name": "독트린",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/doctrine",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 후방에 바로 들어가 테슬라 캐논으로 조준 없이 계속 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 단숨에 거리를 좁혀 지원가를 끊어 냅니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 뒤를 잡고 방어 매트릭스로 투사체를 지우며 쉽게 물어 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "tracer",
+      "reason": "점멸로 옆과 뒤를 돌아 붙어 맞추기 어렵게 만들고 시간 역행으로 빠집니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "질풍참으로 빠르게 파고들고 튕겨내기로 투사체를 되돌려 압박합니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "잠복으로 땅 밑에서 다가가 드릴 돌진으로 진형을 흩고 순간 화력을 넣습니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lucio",
+      "reason": "벽 타기와 소리 파동으로 맞추기 어렵게 움직이며 진형 밖으로 밀어냅니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 조준 없이 피해를 넣고 소멸로 위험한 교전을 쉽게 빠집니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "빠른 이동 속도와 펄사 어뢰로 거리를 벌린 채 우리 팀을 유리하게 만듭니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "은신으로 접근해 해킹으로 기술을 막고 팀과 함께 빠르게 끊어 냅니다"
+     }
+    ]
+   }
+  },
+  "doomfist": {
+   "name": "둠피스트",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/doomfist",
+   "counters": {
+    "tank": [
+     {
+      "hero": "mauga",
+      "reason": "높은 체력과 쉬지 않는 사격으로 파고드는 둠피스트를 바로 녹입니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 끌어와 한 번에 잡고 숨 돌리기로 오래 버팁니다"
+     },
+     {
+      "hero": "orisa",
+      "reason": "방어 강화로 밀치기를 무시하고 투창으로 진입을 끊어 냅니다"
+     },
+     {
+      "hero": "domina",
+      "reason": "단단한 버티기와 견제로 둠피스트의 치고 빠지기를 막아 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "높은 공중에 떠 있어 둠피스트의 근접 콤보가 전혀 닿지 않습니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑이 진입 경로를 감시하고 과부하로 맞싸움에서 버텨 냅니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 거리를 벌리고 점착 폭탄으로 파워 블록 밖에서 때립니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "강습 모드의 화력으로 들어오는 둠피스트를 순식간에 녹입니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중에서 아군을 받쳐 주며 둠피스트의 근접 공격을 피해 다닙니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 큰 피해를 넣고 초월로 콤보 피해를 무력화합니다"
+     },
+     {
+      "hero": "mizuki",
+      "reason": "꾸준한 회복과 견제로 둠피스트에게 물린 아군을 다시 살려 냅니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "공중 기동으로 콤보를 피하고 펄사 어뢰로 아군을 급히 회복합니다"
+     }
+    ]
+   }
+  },
+  "ramattra": {
+   "name": "라마트라",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/ramattra",
+   "counters": {
+    "tank": [
+     {
+      "hero": "mauga",
+      "reason": "큰 몸에 개틀링 치명타가 잘 박히고 사이버 투혼으로 절멸을 버텨 냅니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "갈고리로 끌어 한 번에 큰 피해를 주고 숨돌리기로 절멸 지속 피해를 버팁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "ashe",
+      "reason": "네메시스 펀치가 닿지 않는 장거리에서 큰 몸에 헤드샷을 꾸준히 넣습니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "공중에 떠 있어 네메시스 펀치와 근접 압박을 피하며 로켓을 퍼붓습니다"
+     },
+     {
+      "hero": "symmetra",
+      "reason": "공허 방벽과 막기에 광선을 대 충전한 뒤 최대 화력으로 녹여 버립니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑과 과부하 화력이 큰 몸을 꾸준히 깎고 근접 진입을 억제합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 큰 몸을 빠르게 녹이고 초월로 절멸 피해를 상쇄합니다"
+     },
+     {
+      "hero": "doctrine",
+      "reason": "멀리서 꾸준히 견제해 라마트라가 진입하기 전에 체력을 크게 깎아 둡니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "생체 수류탄으로 회복을 끊고 수면총으로 네메시스 형태 진입을 막아 냅니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 절멸과 네메시스 펀치 몰아치기를 무력화합니다"
+     }
+    ]
+   }
+  },
+  "lifeweaver": {
+   "name": "라이프위버",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/lifeweaver",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "파일 드라이버로 후방에 뛰어들어 체력 낮은 라이프위버를 계속 흔듭니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 붙어 테슬라 캐논을 쏘면 꽃잎 발판에 올라가도 놓치지 않습니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 순식간에 붙어 벽꿍으로 터뜨려 대시를 쓸 틈을 주지 않습니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 끝까지 쫓아가고 방어 매트릭스로 가시 공격까지 지워 버립니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "vendetta",
+      "reason": "빠른 근접 돌진으로 붙으면 라이프위버가 대시만으로는 거리를 못 벌립니다"
+     },
+     {
+      "hero": "tracer",
+      "reason": "점멸로 원기 회복 대시를 따라붙고 펄스 폭탄으로 순식간에 끝냅니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "질풍참으로 높은 곳까지 쫓아가고 튕겨내기로 가시 공격을 되돌려 줍니다"
+     },
+     {
+      "hero": "anran",
+      "reason": "근거리 폭딜과 돌진기로 후방까지 파고들어 약한 라이프위버를 노립니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "하늘을 자유롭게 날아다녀 꽃잎 발판의 고지 이점을 쉽게 무력화합니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "벽타기로 따라붙고 소리 파동으로 밀쳐 꽃잎 발판에서 떨어뜨립니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "도리깨 투척과 방패 밀쳐내기로 붙어 오는 아군 다이버를 잘 지켜줍니다"
+     }
+    ]
+   }
+  },
+  "reinhardt": {
+   "name": "라인하르트",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/reinhardt",
+   "counters": {
+    "tank": [
+     {
+      "hero": "roadhog",
+      "reason": "갈고리 사슬로 방벽 뒤 라인을 끌어내 한 번에 큰 피해를 줍니다"
+     },
+     {
+      "hero": "mauga",
+      "reason": "소이 기관총 연사로 방벽을 빠르게 녹이고 치명타로 압박합니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 형태 주먹이 방벽을 관통해 라인을 직접 때립니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 쏘면 근접 위주인 라인이 손쓸 수 없습니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑과 대못 발사기로 방벽을 깎고 큰 몸집을 꾸준히 맞힙니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행하며 점착 폭탄을 방벽 너머로 붙여 안전하게 딜합니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "강습 모드 화력이 방벽을 순식간에 깨고 라인을 녹여 버립니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 큰 몸집의 라인이 받는 피해를 크게 늘립니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중에 떠서 움직여 라인의 망치 사거리 밖에서 싸울 수 있습니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "생체 수류탄으로 회복을 막고 돌진하는 라인을 수면총으로 재웁니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "증폭 매트릭스로 방벽을 빠르게 깨고 불사 장치로 대지분쇄에 대응합니다"
+     }
+    ]
+   }
+  },
+  "wrecking-ball": {
+   "name": "레킹볼",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/wrecking-ball",
+   "counters": {
+    "tank": [
+     {
+      "hero": "mauga",
+      "reason": "두 기관총의 지속 화력으로 보호막과 체력을 빠르게 녹여 볼이 버티지 못합니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 굴러오는 볼을 끌어와 원콤 압박을 넣고 진입을 끊어 냅니다"
+     },
+     {
+      "hero": "junker-queen",
+      "reason": "톱니칼 출혈과 도륙으로 보호막을 무시하는 피해를 넣고 근접전에서 이깁니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 볼을 끝까지 따라가고 방어 매트릭스로 아군 진입 피해를 막아 줍니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "symmetra",
+      "reason": "감시 포탑이 볼을 느리게 해서 기동성을 죽이고 광자 발사기로 바로 녹입니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "강습 형태의 높은 지속 화력으로 보호막째 볼을 순식간에 쫓아냅니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑이 굴러 들어오는 볼을 계속 맞히고 대못 발사기 근접 화력도 강합니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "헬파이어 샷건이 근접한 큰 몸통에 다 박혀 들어온 볼에게 큰 피해를 줍니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 받는 피해를 늘려 단단한 볼을 팀 화력으로 녹이게 합니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 파일드라이버 연계를 버티고 생체탄 발사기로 꾸준히 맞서 싸웁니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총의 원거리 피해가 강하고 치유의 태양석이 볼의 견제를 버티게 합니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "수면총으로 굴러오는 볼을 재우고 생체 수류탄으로 보호막 회복도 막습니다"
+     }
+    ]
+   }
+  },
+  "roadhog": {
+   "name": "로드호그",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/roadhog",
+   "counters": {
+    "tank": [
+     {
+      "hero": "mauga",
+      "reason": "큰 몸집에 체인건 치명타를 쏟아붓고 심장 박동 과충전으로 맞딜을 버팁니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 사슬 갈고리와 돼지우리를 지워 콤보를 끊어 냅니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽으로 갈고리를 막고 키네틱 손아귀로 돼지우리를 흡수합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "bastion",
+      "reason": "설정: 강습 화력이 큰 몸집에 다 박혀 숨돌리기 회복량을 넘어섭니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "갈고리가 닿지 않는 공중에서 점착 폭탄과 광선 집중을 퍼붓습니다"
+     },
+     {
+      "hero": "symmetra",
+      "reason": "감시 포탑으로 진입을 막고 광자 발사기 광선으로 큰 몸집을 녹입니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑과 과부하 대못 발사기로 큰 히트박스를 꾸준히 깎아 냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "doctrine",
+      "reason": "꾸준한 팀 압박으로 숨돌리기 회복이 피해를 따라가지 못하게 합니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 갈고리 원콤을 막고 증폭 매트릭스로 큰 몸집을 녹입니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "소리 증폭기 넉백과 빠른 이동으로 갈고리 각을 피하고 아군을 빼냅니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 받는 피해를 늘려 팀 화력이 숨돌리기를 넘게 합니다"
+     }
+    ]
+   }
+  },
+  "lucio": {
+   "name": "루시우",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/lucio",
+   "counters": {
+    "tank": [
+     {
+      "hero": "hazard",
+      "reason": "벽과 근거리 폭딜로 루시우의 이동 동선을 막고 빠르게 잡아냅니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "테슬라 캐논은 조준 없이 맞아 벽타기 중인 루시우도 쉽게 잡습니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 도망치는 루시우를 끝까지 쫓아갑니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "탐식의 소용돌이가 벽타는 루시우를 끌어내리고 속도까지 늦춥니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 쏴 루시우의 사거리와 소리 파동이 닿지 않습니다"
+     },
+     {
+      "hero": "vendetta",
+      "reason": "빠른 근접 돌진으로 루시우를 붙잡아 한타 전에 끊어냅니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "땅속 이동과 돌진으로 후방 루시우를 기습해 순식간에 잡아냅니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "강철 덫과 범위 폭발로 빠르게 움직이는 루시우를 묶어 처리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀가 자동 추적돼 빠른 루시우와 1대1에서 이깁니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중 비행으로 루시우 손이 닿지 않는 곳에서 꾸준히 견제합니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "도리깨 투척과 방패로 루시우의 돌진과 밀쳐내기를 받아칩니다"
+     }
+    ]
+   }
+  },
+  "reaper": {
+   "name": "리퍼",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/reaper",
+   "counters": {
+    "tank": [
+     {
+      "hero": "hazard",
+      "reason": "가시 벽으로 접근로를 끊고 근접 맞싸움 체급도 리퍼에게 밀리지 않습니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "키네틱 손아귀로 산탄을 흡수하고 중거리에서 견제해 근접을 막습니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "갈고리 사슬로 끌어와 한 번에 잡고 숨돌리기로 산탄 피해도 버팁니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 산탄을 막고 근접전에서 해머로 리퍼를 강하게 압박합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "sojourn",
+      "reason": "산탄 사거리 밖에서 레일건으로 끊고 파워 슬라이드로 거리를 벌립니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "장거리 저격으로 접근 전에 잡고 갈고리 발사로 리퍼 진입을 피합니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "질풍참과 벽 타기로 거리를 조절하며 표창으로 멀리서 깎아냅니다"
+     },
+     {
+      "hero": "cassidy",
+      "reason": "중거리 피스키퍼 헤드샷으로 빠르게 잡고 구르기로 근접을 피합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패로 산탄을 막고 도리깨 투척으로 밀쳐 근접을 무력화합니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "소리 파동으로 밀어내고 벽 타기와 속도 증폭으로 산탄 거리를 벗어납니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "수면총으로 진입을 끊고 생체 수류탄으로 리퍼의 흡혈 회복을 막습니다"
+     }
+    ]
+   }
+  },
+  "mauga": {
+   "name": "마우가",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/mauga",
+   "counters": {
+    "tank": [
+     {
+      "hero": "domina",
+      "reason": "멀리서 꾸준히 견제해 마우가가 붙기 전에 체력을 깎고 교전을 주도합니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽으로 체인건 사격을 받아 내며 에너지를 빠르게 채워 역공합니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 체인건 탄환을 지워 마우가의 화력과 흡혈을 끊습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기 빔이 큰 몸집에 계속 붙어 충전되면서 마우가를 빠르게 녹입니다"
+     },
+     {
+      "hero": "mei",
+      "reason": "냉각총으로 마우가를 둔화시키고 급속 빙결로 집중 사격을 끊어 냅니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑 견제와 과부하 추가 체력으로 버티면서 큰 몸집을 꾸준히 깎습니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "헬파이어 샷건이 큰 몸집에 다 맞고 망령화로 케이지 결투를 빠져나갑니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "illari",
+      "reason": "태양 소총으로 사거리 밖에서 때리고 치유의 태양석으로 화상 피해를 버팁니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 큰 몸집 피해를 키우고 초월로 케이지 결투를 무력화합니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "정화의 방울로 화상을 지우고 무적을 걸어 마우가의 집중 공격을 끊어 냅니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 케이지 결투 속 아군을 살리고 높은 지속 치유로 버팁니다"
+     }
+    ]
+   }
+  },
+  "mercy": {
+   "name": "메르시",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/mercy",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "구르기와 갈고리 고정으로 후방 메르시를 덮쳐 동선을 끊어냅니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 공중의 메르시를 끝까지 쫓아가 융합포로 잡아냅니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "도약으로 후방에 파고들어 근접 화력으로 메르시를 묶어둡니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 메르시를 날려 수호천사 동선을 끊고 마무리합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "tracer",
+      "reason": "점멸로 수호천사 도착 지점을 따라붙어 펄스 쌍권총으로 녹입니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "그림자 밟기로 후방에 숨어들어 근거리 산탄으로 순식간에 잡습니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "질풍참과 벽타기로 공중 메르시까지 쫓아가 수리검으로 끝냅니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "잠복으로 발밑까지 파고든 뒤 드릴 돌진으로 메르시를 몰아냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "비행 기동성으로 공중의 메르시를 따라붙어 꾸준히 견제합니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "벽타기와 소리 파동으로 메르시를 밀쳐내 수호천사 동선을 끊습니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀의 유도 공격으로 날아다니는 메르시도 쉽게 맞힙니다"
+     }
+    ]
+   }
+  },
+  "mei": {
+   "name": "메이",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/mei",
+   "counters": {
+    "tank": [
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 고드름을 막고 화염강타로 빙벽 너머까지 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 냉각총 사거리 밖에서 들어가 빠르게 빠져나갑니다"
+     },
+     {
+      "hero": "domina",
+      "reason": "메이 사거리 밖 중거리에서 꾸준히 견제해 접근을 막아 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에 떠 있어 빙벽이 소용없고 냉각총이 닿지 않습니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "먼 거리에서 저격해 메이가 다가오기 전에 처치합니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "유탄을 빙벽 너머로 넘기고 급속 빙결 중에도 지역을 장악합니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "레일건 장거리 견제로 고드름 싸움에서 우위를 가져갑니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중 비행으로 냉각총과 빙벽을 피하며 아군을 지원합니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "글라이드 부스트로 빙벽을 넘고 공중에서 메디블라스터를 꽂습니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 탱키함을 깎고 초월로 눈보라를 버팁니다"
+     }
+    ]
+   }
+  },
+  "moira": {
+   "name": "모이라",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/moira",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "파일 드라이버로 뒷줄을 띄우고 굴러 빠져 소멸 뒤에도 끝까지 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치 연계로 한 번에 몰아치고 파워 블록으로 손아귀 피해를 막아 냅니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽으로 생체 구슬을 끊고 근거리에서 화염 강타와 망치로 체력을 깎습니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 끌어와 원콤을 노리고 숨 돌리기로 손아귀 피해를 버팁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "cassidy",
+      "reason": "자석 수류탄과 피스키퍼 연사로 소멸 직후 착지한 모이라를 빠르게 잡습니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "근거리 헬파이어 샷건 화력이 손아귀 흡혈보다 강해 1대1에서 이깁니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "강습 모드의 높은 지속 화력으로 소멸 쿨 동안 모이라를 녹여 버립니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "충격 지뢰와 유탄 광역 피해로 근접해 오는 모이라를 손쉽게 쫓아냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 잡힌 아군을 빼 와 모이라의 마무리 기회를 끊어 냅니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "생체 수류탄으로 회복을 막고 소멸 후 착지점에 수면총을 맞혀 잡습니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬을 걸어 손아귀 사거리 밖에서 빠르게 체력을 깎아 냅니다"
+     }
+    ]
+   }
+  },
+  "mizuki": {
+   "name": "미즈키",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/mizuki",
+   "counters": {
+    "tank": [
+     {
+      "hero": "junker-queen",
+      "reason": "톱니칼과 도륙으로 상처를 남겨 미즈키 치유를 꾸준히 깎아냅니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "방벽 씌우기로 견제를 받아 내고 고에너지 입자포로 근접 압박합니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 후방 미즈키에게 바로 붙고 방벽 생성기로 시선을 끊습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "genji",
+      "reason": "질풍참과 벽 타기로 파고들어 기동성 약한 미즈키를 빠르게 끊어 냅니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "폭풍 화살과 원거리 헤드샷 한 방으로 체력 낮은 지원가를 노립니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 퍼부어 미즈키의 투사체 견제가 닿기 어렵습니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "먼 거리에서 조준 사격 헤드샷으로 미즈키를 한 번에 정리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중 비행으로 견제를 피하며 아군을 살려 미즈키와 교전을 이깁니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "벽 타기로 투사체를 피하고 소리 파동으로 미즈키를 밀어 냅니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 위협을 피하고 공격력 증폭으로 아군 딜을 끌어올립니다"
+     }
+    ]
+   }
+  },
+  "bastion": {
+   "name": "바스티온",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/bastion",
+   "counters": {
+    "tank": [
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 설정: 강습 탄을 지우고 붙어서 마무리합니다"
+     },
+     {
+      "hero": "mauga",
+      "reason": "큰 체력과 심장 과부하로 버티며 근거리 화력 싸움에서 이깁니다"
+     },
+     {
+      "hero": "junker-queen",
+      "reason": "톱니칼 출혈과 지휘의 외침으로 붙어서 끝까지 압박합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 설정: 강습 탄을 되돌리고 질풍참으로 마무리합니다"
+     },
+     {
+      "hero": "tracer",
+      "reason": "점멸로 옆과 뒤를 잡아 시선이 돌기 전에 근거리에서 끊어 냅니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "긴 사거리 헤드샷과 폭풍 화살로 멈춰 선 포탑 상태를 노립니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "사거리 밖에서 정조준 헤드샷과 다이너마이트로 계속 견제합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "doctrine",
+      "reason": "높은 지원 화력과 생존력으로 맞교전에서 바스티온을 먼저 지웁니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 강습 화력을 받아 내고 증폭 매트릭스로 녹입니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "해킹으로 설정: 강습 전환을 막고 뒤에서 기습해 끊어 냅니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "수면총으로 포탑 상태를 멈추고 생체 수류탄으로 회복을 끊습니다"
+     }
+    ]
+   }
+  },
+  "baptiste": {
+   "name": "바티스트",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/baptiste",
+   "counters": {
+    "tank": [
+     {
+      "hero": "junker-queen",
+      "reason": "광란으로 치유를 막아 재생 파동과 불사 장치 효과를 크게 줄입니다"
+     },
+     {
+      "hero": "domina",
+      "reason": "전열을 강하게 밀어붙여 바티스트가 치유만 하도록 묶어 둡니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 후방에 파고들어 바티스트를 불사 장치 밖으로 날려 보냅니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 고지대 바티스트를 덮치고 테슬라 캐논으로 계속 압박합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "anran",
+      "reason": "근거리 순간 화력이 높아 바티스트의 자가 치유가 따라오지 못합니다"
+     },
+     {
+      "hero": "vendetta",
+      "reason": "빠른 돌진으로 붙어 바티스트가 거리를 벌리기 전에 처치합니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "그림자 밟기로 뒤를 잡고 헬파이어 샷건으로 재생 파동보다 빨리 녹입니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 생체탄 유탄을 되돌리고 질풍참으로 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lucio",
+      "reason": "소리 파동으로 적을 불사 장치 범위 밖으로 밀어내 효과를 무력화합니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "쿠나이 헤드샷으로 바티스트를 견제하고 순보로 위험을 바로 피합니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "공격력 증폭으로 아군 딜러가 불사 장치를 먼저 부수도록 돕습니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "생명의 손길로 집중 공격받는 아군을 빼내 바티스트의 견제를 버팁니다"
+     }
+    ]
+   }
+  },
+  "vendetta": {
+   "name": "벤데타",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/vendetta",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 빠르게 치고 빠져 근접 압박을 계속 흘려 냅니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "파워 블락으로 근접 공격을 받아 내고 로켓 펀치로 되받아칩니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "테슬라 캐논이 조준 없이 맞고 점프 팩으로 거리를 마음대로 정합니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "단단한 근접 맷집과 벽 설치로 돌진 경로를 막고 맞싸움에서 이깁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 쏘아 근접 위주인 상대가 닿을 수 없는 각을 잡습니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "강철 덫과 충격 지뢰로 파고드는 상대를 묶고 폭발 딜로 끊어 냅니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑 설치로 접근 경로를 견제하고 과부하로 근접 싸움을 버팁니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 근접 사거리 밖에 머물며 점착 폭탄으로 꾸준히 깎아 냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구로 받는 피해를 키우고 초월로 돌진 한타를 버텨 냅니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 근접에서 흡수하며 버티고 소멸로 바로 빠져나갑니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "제트팩 비행으로 공중에 머물러 근접 공격이 닿지 않는 거리를 지킵니다"
+     }
+    ]
+   }
+  },
+  "venture": {
+   "name": "벤처",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/venture",
+   "counters": {
+    "tank": [
+     {
+      "hero": "doomfist",
+      "reason": "파워 블록으로 드릴 돌진을 받아내고 로켓 펀치로 바로 끊어냅니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "잠복에서 나온 벤처를 사슬 갈고리로 끌어와 한 번에 잡습니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "높은 체력과 파일드라이버로 근접 견제를 버티며 밀어냅니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "테슬라 캐논이 조준 없이 맞아 잠복 후 튀어나와도 쉽게 지집니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "벤처의 짧은 사거리가 닿지 않는 공중에서 로켓으로 일방 폭격합니다"
+     },
+     {
+      "hero": "cassidy",
+      "reason": "근접 진입 순간 피스키퍼 연사로 높은 순간 피해를 넣어 잡습니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 거리를 벌리고 점착 폭탄으로 접근한 벤처를 녹입니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑이 잠복 후 진입을 바로 감지해 쏘고 과부하로 맞싸움을 이깁니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중에 머물러 벤처의 근접 공격 범위 밖에서 아군을 지원합니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "글라이드 부츠로 공중에 떠 근거리 견제를 피하며 펄사 어뢰로 받아칩니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방패 밀쳐내기와 도리깨 휘두르기로 근접 진입을 바로 받아칩니다"
+     }
+    ]
+   }
+  },
+  "brigitte": {
+   "name": "브리기테",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/brigitte",
+   "counters": {
+    "tank": [
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 폼 주먹이 방벽을 뚫고 방패 든 브리기테를 그대로 때립니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "대지 분쇄로 방패째 쓰러뜨리고 망치 피해량으로 근접전을 이깁니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 뒷라인을 흔들어 브리기테를 아군 보호에만 묶어 둡니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 쏴 도리깨 사거리 밖에서 일방적으로 압박합니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "유탄을 방벽 위로 넘겨 맞히고 강철 덫으로 돌진을 끊어 냅니다"
+     },
+     {
+      "hero": "freja",
+      "reason": "상승 기류로 높이 떠서 도리깨가 닿지 않는 곳에서 폭딜을 넣습니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "강습 모드 화력으로 방벽을 순식간에 깨고 근접 전에 녹여 버립니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "wuyang",
+      "reason": "원거리 투사체로 도리깨 사거리 밖에서 꾸준히 견제할 수 있습니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "하늘을 날며 거리를 유지해 브리기테의 근접 압박을 받지 않습니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "화성 부츠로 공중을 떠다니며 도리깨 사거리 밖에서 견제합니다"
+     }
+    ]
+   }
+  },
+  "sojourn": {
+   "name": "소전",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/sojourn",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 높은 자리에 바로 붙고 테슬라 캐논은 조준 없이 소전을 지집니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "구르기로 뒷라인을 휘젓고 적응형 보호막으로 레일건 한 방을 버팁니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "도약으로 거리를 단숨에 좁히고 근거리 맞싸움에서 소전을 이깁니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 파고들고 파워 블록으로 충전된 레일건을 막아 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 레일건과 오버클럭을 되돌리고 질풍참으로 쫓아가 마무리합니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "폭풍 화살 순간 화력과 헤드 한 방으로 중장거리 저격 싸움에서 앞섭니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "땅속으로 파고들어 기습하고 회피로 레일건을 피하며 근거리에서 이깁니다"
+     },
+     {
+      "hero": "soldier-76",
+      "reason": "생체장을 깔고 꾸준한 히트스캔 화력으로 중거리 맞딜에서 버텨 이깁니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lifeweaver",
+      "reason": "생명의 손길로 레일건에 노려진 아군을 끌어내 한 방 킬을 막아 줍니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 빠르게 움직이며 저격 표적을 피하고 부활로 킬을 되돌립니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 차지샷 한 방 화력으로 중장거리 저격 싸움에서 밀리지 않습니다"
+     }
+    ]
+   }
+  },
+  "soldier-76": {
+   "name": "솔저: 76",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/soldier76",
+   "counters": {
+    "tank": [
+     {
+      "hero": "dmon",
+      "reason": "빠르게 붙어 근접 압박하면 솔저가 거리 유지를 못하고 무너집니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 파고들고 파워 블록으로 사격을 막아 솔저를 끊어냅니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 뒤를 잡고 테슬라 캐논은 조준 없이 솔저를 지집니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "도약으로 순식간에 붙어 생체장 위에서도 솔저를 근접에서 압도합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "vendetta",
+      "reason": "근접 돌진으로 솔저 품에 파고들어 질주로 빠지기 전에 마무리합니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 나선 로켓과 사격을 되돌리고 질풍참으로 마무리합니다"
+     },
+     {
+      "hero": "anran",
+      "reason": "빠른 진입과 순간 화력으로 솔저의 생체장 회복보다 먼저 잡아냅니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "솔저 집탄 사거리 밖 장거리에서 한 방 헤드샷으로 먼저 끊어냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패로 사격을 막고 도리깨 투척으로 근접에서 솔저를 밀어냅니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "빠른 이동으로 사격을 피하고 소리 방벽으로 전술 조준경을 버팁니다"
+     },
+     {
+      "hero": "doctrine",
+      "reason": "팀 단위 압박과 지속 회복으로 솔저의 꾸준한 견제 딜을 받아냅니다"
+     }
+    ]
+   }
+  },
+  "sombra": {
+   "name": "솜브라",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/sombra",
+   "counters": {
+    "tank": [
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타 연계로 체력이 낮은 솜브라를 한 번에 끊습니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 솜브라 사격을 지우고 근접 화력으로 은신 직후를 잡습니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "높은 체력과 근거리 화력으로 뒤를 노린 솜브라를 그대로 받아칩니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "조준이 필요 없는 테슬라 캐논으로 은신 풀린 솜브라를 쉽게 녹입니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "tracer",
+      "reason": "점멸로 해킹 사선을 피하고 펄스 쌍권총 근접 화력으로 먼저 잡습니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "잠복과 드릴 돌진으로 솜브라를 쫓아가 근접 폭발 피해를 넣습니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "레일건 충전 사격 한 방으로 체력이 낮은 솜브라를 순식간에 끊습니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "충격 지뢰와 강철 덫으로 은신해 다가온 솜브라를 바로 잡아냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "kiriko",
+      "reason": "정화의 방울로 해킹을 풀고 순보로 솜브라 기습에서 바로 빠집니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "자동 추적되는 생체 손아귀로 은신 풀린 솜브라를 쉽게 녹입니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "도리깨 연타와 방패 밀쳐내기로 기습한 솜브라를 근접에서 받아칩니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "벽 타기 기동력으로 해킹을 피하고 소리 파동으로 솜브라를 떼어냅니다"
+     }
+    ]
+   }
+  },
+  "sigma": {
+   "name": "시그마",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/sigma",
+   "counters": {
+    "tank": [
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽으로 초구체를 받아내 에너지를 채우고 근접전에서 압도합니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽으로 초구체를 막으며 다가가 망치 근접전에 끌어들이면 유리합니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 형태 주먹질이 방벽을 관통해 시그마와 뒤 아군을 함께 칩니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기 광선이 방벽에 충전되어 시그마 방벽을 빠르게 녹입니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 각도를 바꿔 방벽을 우회하고 점착 폭탄으로 폭딜을 넣습니다"
+     },
+     {
+      "hero": "mei",
+      "reason": "빙벽으로 시그마를 아군과 끊어 놓고 고드름으로 꾸준히 압박합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 중력 붕괴나 강착에 걸린 아군을 바로 빼낼 수 있습니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방패 밀쳐내기와 도리깨로 근접 견제하며 팀을 꾸준히 회복합니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀 광선은 키네틱 손아귀에 흡수되지 않아 꾸준히 피해를 줍니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 시그마를 녹이고 초월로 중력 붕괴 콤보를 받아냅니다"
+     }
+    ]
+   }
+  },
+  "symmetra": {
+   "name": "시메트라",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/symmetra",
+   "counters": {
+    "tank": [
+     {
+      "hero": "dmon",
+      "reason": "근접 교전에서 시메트라와 1대1 맞대결을 이기는 경우가 많아 강합니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 광자 구체를 지우고 부스터로 포탑까지 빠르게 정리합니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 끌어와 고철총 한 방에 체력이 낮은 시메트라를 잡습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "widowmaker",
+      "reason": "광자 발사기가 닿지 않는 장거리에서 헤드샷 한 방으로 시메트라를 끊습니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "먼 거리에서 정조준 사격과 다이너마이트로 시메트라와 포탑을 함께 정리합니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "레일건 충전 사격으로 사거리 밖에서 체력 낮은 시메트라를 순식간에 잡습니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "벽 너머로 쏘는 유탄의 광역 피해로 숨어 있는 포탑과 시메트라를 함께 터뜨립니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "wuyang",
+      "reason": "지속적인 견제와 광역 압박으로 시메트라가 붙기 전에 진입을 끊어냅니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "수면총으로 돌진하는 시메트라를 재우고 생체 수류탄으로 회복까지 끊습니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 포탑을 쉽게 지우고 소멸로 빔 추적에서 빠져나갑니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 빔에 잡힌 아군을 끌어내 시메트라의 충전 피해를 끊어줍니다"
+     }
+    ]
+   }
+  },
+  "sierra": {
+   "name": "시에라",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/sierra",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 후방까지 바로 덮치고 테슬라 캐논은 조준 없이 계속 맞힙니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 빠르게 따라붙고 방어 매트릭스로 투사체를 지워 버립니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 파고들어 빠르게 끊고 파워 블록으로 버팁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "genji",
+      "reason": "질풍참으로 순식간에 붙고 튕겨내기로 공격을 되돌려 줄 수 있습니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "훨씬 먼 사거리에서 헤드샷 한 방으로 먼저 끊어 낼 수 있습니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "음파 화살로 위치를 보고 폭풍 화살로 근거리 순간 화력을 냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀는 조준 부담 없이 붙고 사라지기로 위험을 쉽게 피합니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패로 공격을 막고 방패 밀쳐내기로 붙어 오면 반격합니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 고화력으로 맞딜이 강하고 치유의 태양석으로 버팁니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "벽타기와 빠른 이동으로 잘 맞지 않고 소리 파동으로 떼어 냅니다"
+     }
+    ]
+   }
+  },
+  "shion": {
+   "name": "시온",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/shion",
+   "counters": {
+    "tank": [
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽과 운동에너지 손아귀로 시온의 사격을 막고 흡수합니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 견제를 막으며 다가가 로켓 해머로 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 파고들어 시온을 바로 덮칩니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "vendetta",
+      "reason": "근접 돌파력이 좋아 일대일 교전에서 시온을 먼저 잡아냅니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "잠복으로 공격을 피하고 드릴 돌진으로 붙어 일대일을 이깁니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "긴 사거리 헤드샷으로 시온이 닿지 않는 거리에서 끊어냅니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "충격 지뢰와 유탄 폭발로 엄폐한 시온도 범위 피해로 압박합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패와 방패 밀쳐내기로 근접 일대일에서 우위를 가져갑니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 버티며 위험하면 소멸로 빠져 끈질기게 싸웁니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총의 정확한 장거리 사격으로 시온을 견제해 냅니다"
+     }
+    ]
+   }
+  },
+  "ana": {
+   "name": "아나",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/ana",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 후방에 바로 뛰어들어 테슬라 캐논으로 아나를 끈질기게 지집니다"
+     },
+     {
+      "hero": "mauga",
+      "reason": "돌진 중엔 수면총이 통하지 않고 쌍기관총 화력으로 아나를 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "파워 블락으로 수면총을 막고 로켓 펀치로 후방 아나를 바로 덮칩니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "anran",
+      "reason": "빠른 근접 진입과 높은 순간 화력으로 혼자 있는 아나를 쉽게 끊어냅니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "땅속으로 파고들어 수면총을 피하고 아나 바로 앞에서 튀어나와 잡습니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 수면총과 생체 수류탄을 되돌리고 질풍참으로 마무리합니다"
+     },
+     {
+      "hero": "tracer",
+      "reason": "점멸로 수면총을 피하며 뒤를 잡고 시간 역행으로 실수를 만회합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lucio",
+      "reason": "속도 증폭과 벽타기로 수면총을 피하고 소리 파동으로 아나를 밀어냅니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 계속 움직여 수면총을 피하고 끊긴 아군을 부활로 살려냅니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "소멸로 수면총을 피하고 생체 손아귀로 아나 체력을 꾸준히 흡수합니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "은신으로 접근해 해킹으로 수면총과 수류탄을 묶고 빠르게 처치합니다"
+     }
+    ]
+   }
+  },
+  "anran": {
+   "name": "안란",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/anran",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "테슬라 캐논은 조준 없이 붙어 지지고 방벽 생성기로 근접 화력을 끊어 냅니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "구르기로 거리를 벌리고 파일드라이버로 띄워 근접 교전을 흐트러뜨립니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 근접 공세를 받아내고 망치 스윙으로 맞싸움을 이깁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "venture",
+      "reason": "잠복으로 공격을 피하고 드릴 돌진으로 붙어 근접 맞싸움을 압도합니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "충격 지뢰와 유탄 발사기 광역 피해로 다가오는 근접 영웅을 끊어 냅니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "점프 추진기로 공중에 떠 있으면 근거리 위주의 공격이 닿지 않습니다"
+     },
+     {
+      "hero": "mei",
+      "reason": "냉각총으로 발을 묶고 빙벽으로 진입로를 막아 근접 싸움을 유리하게 만듭니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 조준 없이 흡수하며 회복하고 소멸로 위기를 빠져나갑니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패와 방패 밀쳐내기로 근접 진입을 막고 체력 회복으로 버팁니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "해킹으로 기술을 봉쇄해 진입과 탈출을 막고 위치 변환기로 빠집니다"
+     }
+    ]
+   }
+  },
+  "ashe": {
+   "name": "애쉬",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/ashe",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 바로 붙어 코치건 거리를 무시하고 방벽 생성기로 저격을 막습니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 순식간에 파고들고 파워 블락으로 조준 사격을 흡수합니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 고지대를 쓸고 다녀 애쉬가 자리를 잡지 못합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "widowmaker",
+      "reason": "애쉬보다 긴 사거리와 한 방 헤드샷으로 장거리 저격전에서 이깁니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "음파 화살로 위치를 잡고 폭풍 화살로 근중거리 순간 화력에서 앞섭니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "땅속으로 파고들어 다가간 뒤 기습해 코치건 대응 전에 처치합니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 조준 사격과 다이너마이트를 되돌리고 질풍참으로 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 저격 각에 걸린 아군을 즉시 빼내 헤드샷을 무력화합니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "정화의 방울로 다이너마이트 화상을 지우고 순보로 저격 각을 피합니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "은신으로 뒤를 잡고 해킹으로 코치건을 막아 도망을 차단합니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "수면총으로 애쉬를 재우고 생체 수류탄으로 회복을 끊어 처치를 돕습니다"
+     }
+    ]
+   }
+  },
+  "echo": {
+   "name": "에코",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/echo",
+   "counters": {
+    "tank": [
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 점착 폭탄과 광선 집중을 지우고 부스터로 공중까지 추격합니다"
+     },
+     {
+      "hero": "domina",
+      "reason": "중거리 화력이 강해 공중의 에코와 주고받는 교전에서 우위를 가져갑니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 공중의 에코에 붙고 테슬라 캐논으로 조준 없이 지져 버립니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽으로 광선 집중 마무리를 막고 충전된 입자포로 되받아칩니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "reaper",
+      "reason": "그림자 밟기로 근접해 헬파이어 샷건으로 낮게 내려온 에코를 순식간에 녹입니다"
+     },
+     {
+      "hero": "tracer",
+      "reason": "점멸로 점착 폭탄을 피하며 펄스 쌍권총으로 체력 낮은 에코를 끊어냅니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "레일건 충전 샷으로 비행 중인 에코를 장거리에서 한 방에 크게 깎습니다"
+     },
+     {
+      "hero": "soldier-76",
+      "reason": "헤비 펄스 소총 히트스캔으로 공중의 에코를 꾸준히 맞히고 나선 로켓으로 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "illari",
+      "reason": "태양 소총 충전 사격이 장거리 히트스캔이라 날아다니는 에코를 쉽게 잡아냅니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "메디블라스터와 펄서 어뢰 자동 추적으로 공중의 에코를 계속 압박합니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀가 자동 조준이라 근접한 에코를 흡수하며 1대1을 이깁니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "쿠나이 헤드샷으로 에코를 견제하고 정화의 방울로 점착 폭탄 피해를 줄입니다"
+     }
+    ]
+   }
+  },
+  "emre": {
+   "name": "엠레",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/emre",
+   "counters": {
+    "tank": [
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽으로 엠레 사격을 막고 에너지를 채워 역으로 녹여 버립니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 엠레의 집중 사격을 지우고 부스터로 바로 붙어 압박합니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽과 키네틱 손아귀로 엠레의 딜을 흡수하며 거리 싸움을 이깁니다"
+     },
+     {
+      "hero": "junker-queen",
+      "reason": "톱니칼 출혈과 지휘의 외침으로 엠레와의 근접 교전에서 버텨 이깁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "widowmaker",
+      "reason": "엠레 사거리 밖 장거리에서 머리 한 방으로 먼저 끊어 낼 수 있습니다"
+     },
+     {
+      "hero": "soldier-76",
+      "reason": "정확한 히트스캔과 생체장 덕분에 엠레와의 정면 맞딜에서 우위를 가집니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "바이퍼 정조준 헤드샷으로 중장거리에서 엠레를 빠르게 압박합니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "폭풍 화살 순간 화력으로 엠레가 자리 잡기 전에 처치할 수 있습니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 엠레에게 집중된 아군을 빼내 처치를 막아 줍니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 빠르게 옮겨 다니며 엠레의 견제 피해를 꾸준히 되돌립니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 엠레의 몰아치는 화력에도 아군이 죽지 않게 지켜 줍니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 히트스캔으로 엠레를 견제하며 치유의 태양석으로 버팁니다"
+     }
+    ]
+   }
+  },
+  "orisa": {
+   "name": "오리사",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/orisa",
+   "counters": {
+    "tank": [
+     {
+      "hero": "mauga",
+      "reason": "쌍 기관총 지속 사격과 화상 누적으로 방벽 없는 오리사를 녹입니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "숨돌리기로 버티며 고철총 근접 폭딜로 큰 몸집을 크게 깎습니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "키네틱 손아귀로 투사체를 흡수하고 방벽으로 사격을 막아냅니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "오리사의 지속 사격으로 입자 방벽을 충전해 고에너지로 녹입니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기 빔이 큰 몸집에 쉽게 붙어 충전 딜로 빠르게 녹입니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑과 대못 발사기 화력으로 요새 중에도 꾸준히 체력을 깎습니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "강습 모드 화력으로 오리사의 큰 체력과 방어력을 빠르게 뚫습니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 쏘며 오리사의 직선 사격과 투창을 쉽게 피합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "brigitte",
+      "reason": "방패 밀쳐내기와 수리 팩으로 근접 교전을 버티며 꾸준히 견제합니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "속도 증폭으로 투창 각을 벗어나고 소리 파동으로 진형을 흔듭니다"
+     },
+     {
+      "hero": "doctrine",
+      "reason": "원거리 견제와 팀 유지력으로 오리사의 전진 압박을 꾸준히 꺾습니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 큰 몸집의 받는 피해를 늘려 팀 화력을 키웁니다"
+     }
+    ]
+   }
+  },
+  "wuyang": {
+   "name": "우양",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/wuyang",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 뒷라인에 뛰어들어 파일드라이버로 우양을 흔듭니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 바로 붙어 테슬라 캐논으로 조준 없이 우양을 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 파고들어 우양을 빠르게 끊어 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "venture",
+      "reason": "땅굴 파기로 몰래 다가가 드릴 돌진으로 우양을 기습합니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "점프 추진기로 높이 떠 우양의 투사체가 닿기 힘든 곳에서 폭격합니다"
+     },
+     {
+      "hero": "anran",
+      "reason": "빠른 돌진과 근거리 폭딜로 우양에게 붙어 짧은 시간에 잡아 냅니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 우양의 투사체를 되돌리고 질풍참으로 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중 기동으로 아군을 받쳐 우양 쪽보다 교전 지속력이 앞섭니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 피하며 공격력 증폭과 부활로 우양의 견제를 넘깁니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "하이퍼 링과 펄사 어뢰로 아군 속도와 회복을 올려 싸움을 이깁니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "볼륨 업과 속도 증폭으로 우양의 견제를 버티며 진입을 돕습니다"
+     }
+    ]
+   }
+  },
+  "widowmaker": {
+   "name": "위도우메이커",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/widowmaker",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 단숨에 붙고 테슬라 캐논은 조준 없이 위도우를 지집니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 저격 위치까지 굴러가 계속 흔들어 저격을 막습니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 높은 곳까지 날아가 위도우를 끊어 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "vendetta",
+      "reason": "빠르게 거리를 좁혀 근접전으로 끌고 가면 위도우가 버티지 못합니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "땅굴 파기로 몰래 접근해 저격 자리에서 위도우를 바로 덮칩니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "벽 타기와 질풍참으로 고지대에 붙어 근접에서 위도우를 잡아냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "kiriko",
+      "reason": "순보로 아군에게 붙어 살고 정화의 방울로 독 지뢰도 지워 줍니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 저격당할 아군을 끌어와 헤드샷 각을 지워 줍니다"
+     },
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 빠르게 오가며 부활로 저격당한 아군을 되살립니다"
+     }
+    ]
+   }
+  },
+  "winston": {
+   "name": "윈스턴",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/winston",
+   "counters": {
+    "tank": [
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 점프해 온 윈스턴을 끌어 근접 일격 콤보로 큰 피해를 줍니다"
+     },
+     {
+      "hero": "mauga",
+      "reason": "근거리 기관총 연사가 큰 몸집에 다 박히고 심장 박동으로 오래 버팁니다"
+     },
+     {
+      "hero": "junker-queen",
+      "reason": "근거리 산탄총과 도륙의 출혈 피해로 윈스턴의 다이브를 받아칩니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 형태 주먹이 방벽을 관통해 근거리 싸움을 이겨 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "bastion",
+      "reason": "설정: 강습의 압도적 화력으로 다이브 온 윈스턴을 순식간에 녹입니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑과 근거리 대못 발사기, 초과 동력으로 다이브를 버텨 냅니다"
+     },
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기가 방벽을 무시하고 감시 포탑으로 진입 동선을 막습니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "헬파이어 샷건의 근거리 폭딜로 큰 몸집을 빠르게 깎아 냅니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 받는 피해를 늘려 윈스턴을 빠르게 녹여 냅니다"
+     },
+     {
+      "hero": "mizuki",
+      "reason": "근거리 교전에 강한 견제와 회복으로 다이브를 버티며 받아칩니다"
+     }
+    ]
+   }
+  },
+  "illari": {
+   "name": "일리아리",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/illari",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 후방 일리아리에게 바로 붙고 테슬라 캐논이 조준 없이 들어갑니다"
+     },
+     {
+      "hero": "junker-queen",
+      "reason": "톱니칼로 끌어와 도륙 출혈을 걸면 치유가 깎여 버티기 어렵습니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치로 진입해 벽꽝을 넣고 파워 블록으로 태양 작렬도 버팁니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽으로 소총 차징 사격을 받아내며 에너지를 쉽게 채웁니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "anran",
+      "reason": "근거리 순간 화력으로 기동기 하나뿐인 일리아리를 빠르게 끊어냅니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "잠복으로 땅속에서 접근해 튀어나오며 체력 낮은 일리아리를 노립니다"
+     },
+     {
+      "hero": "vendetta",
+      "reason": "빠른 근접 돌진으로 붙어 분출 하나로는 거리를 벌리기 어렵습니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "장거리 바이퍼 헤드샷으로 소총 사거리 밖에서 먼저 견제할 수 있습니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀는 조준이 쉬워 근거리 결투에서 일리아리를 이깁니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "태양 작렬에 맞은 아군을 끌어당겨 연계 폭발을 무력화합니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "정화의 방울로 태양 작렬 표식을 지우고 쿠나이 헤드샷도 강합니다"
+     },
+     {
+      "hero": "wuyang",
+      "reason": "지속 치유와 견제로 일리아리의 소총 압박을 버티며 맞받아칩니다"
+     }
+    ]
+   }
+  },
+  "zarya": {
+   "name": "자리야",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/zarya",
+   "counters": {
+    "tank": [
+     {
+      "hero": "reinhardt",
+      "reason": "방벽이 빠지는 틈에 화염 강타와 망치로 근접 압박해 에너지 충전 전에 끊어냅니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "탐식의 소용돌이와 네메시스 주먹이 입자 방벽을 무시하고 들어가 꾸준히 압박합니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "방벽이 빠진 순간 사슬 갈고리로 끌어와 한 번에 큰 피해를 넣어 잡아냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "mei",
+      "reason": "빙벽으로 자리야를 아군과 떼어놓고 급속 빙결로 중력자탄 연계를 버텨냅니다"
+     },
+     {
+      "hero": "bastion",
+      "reason": "설정: 강습의 높은 연사 화력으로 방벽 쿨이 돌아올 때까지 체력을 크게 깎습니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "짧은 사거리의 자리야를 멀리서 바이퍼로 견제하고 충격 샷건으로 거리를 벌립니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 중력자탄 연계를 무력화하고 증폭 매트릭스로 방벽을 빠르게 뚫습니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패로 근접 빔을 막고 도리깨 투척으로 거리를 벌려 아군을 지켜냅니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 중력자탄에 묶인 아군을 끌어내 궁극기 연계를 끊어냅니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "해킹으로 방벽 씌우기를 막아 에너지 충전을 끊고 집중 공격을 유도합니다"
+     }
+    ]
+   }
+  },
+  "junker-queen": {
+   "name": "정커퀸",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/junker-queen",
+   "counters": {
+    "tank": [
+     {
+      "hero": "zarya",
+      "reason": "방벽 씌우기로 톱니칼·도륙을 받아내 에너지를 채우고 근접에서 녹입니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 산탄을 막고 근접 화력과 대지분쇄로 돌진을 끊습니다"
+     },
+     {
+      "hero": "mauga",
+      "reason": "근접 난전에서 지속 화력과 흡혈이 정커퀸의 상처 회복보다 앞섭니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽으로 견제를 막고 강착으로 돌진하는 정커퀸을 끊어냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "sierra",
+      "reason": "사거리 우위로 정커퀸이 다가오기 전에 체력을 크게 깎아 둡니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "강철 덫과 충격 지뢰로 돌진을 멈추고 근접 길목에 큰 피해를 줍니다"
+     },
+     {
+      "hero": "mei",
+      "reason": "냉각총으로 발을 묶고 빙벽으로 지휘의 외침 진입을 끊어냅니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "공중에 떠 있어 근접 위주의 정커퀸이 닿지 못하고 로켓만 맞습니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "sombra",
+      "reason": "해킹으로 지휘의 외침과 도륙을 묶어 진입 타이밍을 끊어 놓습니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 근접 난전을 버티고 소멸로 학살 범위를 빠져나갑니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 받는 피해를 키우고 초월로 학살 한타를 버텨냅니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "정화의 방울로 학살 치유 차단과 상처 출혈을 한 번에 지워 줍니다"
+     }
+    ]
+   }
+  },
+  "junkrat": {
+   "name": "정크랫",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/junkrat",
+   "counters": {
+    "tank": [
+     {
+      "hero": "hazard",
+      "reason": "높은 체력과 도약으로 붙어 근거리 산탄으로 빠르게 잡아냅니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 유탄과 충격 지뢰를 지우고 부스터로 추격합니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "갈고리 사슬로 끌어와 한 콤보에 잡고 숨 돌리기로 버팁니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽과 키네틱 손아귀로 유탄 세례를 흡수해 막아냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에 떠 있어 유탄이 닿기 어렵고 위에서 로켓으로 폭격합니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "바이퍼 정조준으로 유탄 사거리 밖에서 머리를 노려 끊어냅니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "먼 거리에서 한 방 저격으로 접근 전에 정크랫을 지워버립니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 유탄을 피하며 점착 폭탄과 광선으로 빠르게 녹입니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 타이어나 덫에 걸린 아군을 즉시 빼내 살립니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "공중 기동으로 유탄을 피하고 펄사 어뢰로 아군을 회복합니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬을 걸고 중거리 구슬로 체력 낮은 정크랫을 녹입니다"
+     }
+    ]
+   }
+  },
+  "jetpack-cat": {
+   "name": "제트팩 캣",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/jetpackcat",
+   "counters": {
+    "tank": [
+     {
+      "hero": "hazard",
+      "reason": "도약으로 공중 캣까지 붙어 근접 압박을 계속 넣을 수 있습니다"
+     },
+     {
+      "hero": "winston",
+      "reason": "테슬라 캐논은 조준이 필요 없어 날아다니는 캣도 쉽게 지집니다"
+     },
+     {
+      "hero": "mauga",
+      "reason": "두 체인건 연사로 공중 캣에게 꾸준히 피해와 화상을 누적합니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 공중까지 쫓아가 융합포로 캣을 몰아붙일 수 있습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "ashe",
+      "reason": "정조준 히트스캔으로 멀리 떠 있는 캣을 헤드샷으로 잡아냅니다"
+     },
+     {
+      "hero": "cassidy",
+      "reason": "피스키퍼 히트스캔과 자석 수류탄으로 공중 캣을 확실히 잡습니다"
+     },
+     {
+      "hero": "soldier-76",
+      "reason": "중펄스 소총 히트스캔 연사로 떠다니는 캣을 꾸준히 깎아냅니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 같은 높이에서 점착 폭탄과 광선 집중으로 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "baptiste",
+      "reason": "히트스캔 3점사로 공중 캣을 맞히고 불사 장치로 교전을 버팁니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀는 자동 조준이라 날아다니는 캣도 쉽게 흡수합니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 충전 사격으로 멀리 떠 있는 캣을 정확히 맞힙니다"
+     }
+    ]
+   }
+  },
+  "zenyatta": {
+   "name": "젠야타",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/zenyatta",
+   "counters": {
+    "tank": [
+     {
+      "hero": "zarya",
+      "reason": "방벽 씌우기로 부조화 구슬 피해를 흡수하고 에너지를 채워 역으로 압박합니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 기동기 없는 젠야타에게 순식간에 붙어 끊어냅니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 구슬을 지우고 부스터로 후방 젠야타를 바로 덮칩니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "genji",
+      "reason": "질풍참으로 파고들고 튕겨내기로 구슬을 되돌려 이동기 없는 젠야타를 잡습니다"
+     },
+     {
+      "hero": "emre",
+      "reason": "높은 순간 화력으로 체력 250의 젠야타를 짧은 교전에 녹여버립니다"
+     },
+     {
+      "hero": "freja",
+      "reason": "상승 기류로 높은 각을 잡고 정조준 연사로 느린 젠야타를 멀리서 끊습니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "충전된 레일건 헤드샷 한 방으로 덩치 큰 젠야타를 장거리에서 처치합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 구슬을 피해 다니며 공격력 증폭으로 아군 저격을 강화합니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중 기동으로 구슬 견제를 피하고 아군을 끌어와 부조화 집중을 무력화합니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "정화의 방울로 부조화를 지우고 순보로 위기 아군을 즉시 살려냅니다"
+     },
+     {
+      "hero": "wuyang",
+      "reason": "꾸준한 원거리 견제와 회복으로 부조화 연계를 버티며 젠야타를 압박합니다"
+     }
+    ]
+   }
+  },
+  "juno": {
+   "name": "주노",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/juno",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 공중의 주노에게 바로 붙고 테슬라 캐논은 조준 없이 맞힙니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 공중까지 쫓아가 근거리 융합포로 체력 낮은 주노를 압박합니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "맹렬한 도약으로 후방에 파고들어 근접 화력으로 주노를 빠르게 잡아냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "soldier-76",
+      "reason": "히트스캔 소총이라 공중에서 천천히 떠 있는 주노를 꾸준히 맞힐 수 있습니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "정조준 히트스캔 헤드샷으로 마스 부츠로 떠 있는 주노를 먼 거리에서 끊어냅니다"
+     },
+     {
+      "hero": "tracer",
+      "reason": "점멸로 글라이드 부스트를 따라붙고 근접 펄스 쌍권총으로 주노를 순식간에 녹입니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "풀차지 헤드샷 한 방으로 공중에 뜬 주노를 장거리에서 바로 처치합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀는 조준 없이 붙어서 공중의 주노에게 꾸준히 피해를 넣습니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "빠른 이동 속도로 붙어서 소리 파동으로 주노를 밀어내 진형에서 떨어뜨립니다"
+     },
+     {
+      "hero": "sombra",
+      "reason": "은신으로 접근해 해킹으로 글라이드 부스트를 막아 주노의 도주를 끊습니다"
+     }
+    ]
+   }
+  },
+  "cassidy": {
+   "name": "캐서디",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/cassidy",
+   "counters": {
+    "tank": [
+     {
+      "hero": "sigma",
+      "reason": "키네틱 손아귀로 난사와 자력 수류탄을 흡수하고 실험용 방벽으로 중거리 견제를 막습니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽과 방벽 씌우기로 캐서디 딜을 받아 오히려 에너지를 충전합니다"
+     },
+     {
+      "hero": "orisa",
+      "reason": "방어 강화로 헤드샷 추가 피해와 자력 수류탄을 버티며 투창으로 견제합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "widowmaker",
+      "reason": "캐서디 사거리 밖 장거리에서 한 방 헤드샷으로 먼저 끊어낼 수 있습니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "폭풍 화살 순간 폭딜과 음파 화살 위치 파악으로 중장거리 대결에서 앞섭니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "충전된 레일건 헤드샷으로 더 먼 거리에서 원콤을 노리고 파워 슬라이드로 빠집니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 황야의 무법자와 헤드샷 마무리를 막아 아군을 살립니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "장거리 수면총으로 캐서디를 재우고 생체 수류탄으로 회복을 끊어 잡습니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패로 근접 난사를 막고 방패 밀쳐내기로 붙어 압박합니다"
+     }
+    ]
+   }
+  },
+  "kiriko": {
+   "name": "키리코",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/kiriko",
+   "counters": {
+    "tank": [
+     {
+      "hero": "winston",
+      "reason": "점프 팩으로 뒤를 파고들어 테슬라 캐논으로 순보 후에도 계속 지집니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "파일드라이버로 뒷라인을 흔들고 구르기로 순보한 키리코를 끝까지 쫓습니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타로 순식간에 접근해 체력 낮은 키리코를 한 콤보에 잡습니다"
+     },
+     {
+      "hero": "hazard",
+      "reason": "도약으로 순식간에 붙고 근거리 화력으로 체력 낮은 키리코를 빠르게 압박합니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "vendetta",
+      "reason": "빠른 돌진과 근접 베기로 붙어 정화의 방울을 쓸 틈 없이 몰아칩니다"
+     },
+     {
+      "hero": "genji",
+      "reason": "질풍참으로 순보 위치까지 쫓고 튕겨내기로 쿠나이를 되돌려 압박합니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "잠복으로 발밑을 파고들어 드릴 돌진과 근접 화력으로 키리코를 끊어냅니다"
+     },
+     {
+      "hero": "anran",
+      "reason": "높은 기동력으로 측면에 붙어 근거리 폭딜로 키리코를 순식간에 녹입니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "lucio",
+      "reason": "소리 파동으로 키리코를 밀어내고 속도 증폭으로 순보 진입을 쉽게 받아칩니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "공중 기동으로 쿠나이 조준을 어렵게 하고 순보 후에도 위치를 따라잡습니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "도리깨 투척과 방패 밀쳐내기로 근접한 키리코를 쉽게 끊어 냅니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀가 자동 조준이라 순보로 붙어도 꾸준히 딜을 넣고 소멸로 빠집니다"
+     }
+    ]
+   }
+  },
+  "torbjorn": {
+   "name": "토르비욘",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/torbjorn",
+   "counters": {
+    "tank": [
+     {
+      "hero": "junker-queen",
+      "reason": "지휘의 외침으로 버티며 톱니칼로 포탑과 토르비욘을 함께 압박합니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽으로 포탑 사선을 끊고 키네틱 손아귀로 대못을 흡수합니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 대못을 지우고 부스터로 포탑을 빠르게 부숩니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "ashe",
+      "reason": "포탑 사거리 밖에서 정조준으로 저격하고 다이너마이트로 포탑까지 녹입니다"
+     },
+     {
+      "hero": "widowmaker",
+      "reason": "포탑이 닿지 않는 장거리에서 헤드샷으로 토르비욘을 먼저 끊습니다"
+     },
+     {
+      "hero": "soldier-76",
+      "reason": "나선 로켓으로 포탑을 순식간에 부수고 질주로 대못 사선을 피합니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "음파 화살로 숨긴 포탑을 찾고 폭풍 화살로 원거리에서 정리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 포탑 시야를 피하며 공격력 증폭으로 아군 저격을 돕습니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 포탑 사선에 묶인 아군을 끌어내 집중 공격을 무력화합니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "하이퍼 링으로 포탑 구역을 빠르게 지나고 펄사 어뢰로 원거리 견제합니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "생체 수류탄으로 초고열 용광로 시 회복을 끊고 수면총으로 진입을 막습니다"
+     }
+    ]
+   }
+  },
+  "tracer": {
+   "name": "트레이서",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/tracer",
+   "counters": {
+    "tank": [
+     {
+      "hero": "hazard",
+      "reason": "가시 벽으로 점멸 동선을 막고 맹렬한 도약으로 바로 따라붙습니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "강착 기절과 실험용 방벽으로 파고드는 트레이서를 쉽게 끊어냅니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "로켓 펀치와 지진 강타 한 번이면 체력 낮은 트레이서가 빈사가 됩니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 끌어와 근거리 사격 한 번에 바로 처치할 수 있습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "cassidy",
+      "reason": "자력 수류탄 추적과 피스키퍼 한두 발이면 트레이서를 확실히 잡습니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "강철 덫과 근거리 유탄 직격으로 낮은 체력의 트레이서를 녹입니다"
+     },
+     {
+      "hero": "hanzo",
+      "reason": "폭풍 화살 연사로 근접한 트레이서를 순식간에 쓰러뜨릴 수 있습니다"
+     },
+     {
+      "hero": "sojourn",
+      "reason": "레일건 차지샷 한 방과 분열 사격 범위 피해로 빠르게 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "illari",
+      "reason": "태양 소총 차지샷 두 방이면 트레이서를 끝내고 치유 태양석도 버팁니다"
+     },
+     {
+      "hero": "kiriko",
+      "reason": "쿠나이 헤드샷 피해가 커서 근접한 트레이서와 1대1에서 이깁니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬을 걸고 발차기 넉백으로 거리를 벌려 맞설 수 있습니다"
+     }
+    ]
+   }
+  },
+  "pharah": {
+   "name": "파라",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/pharah",
+   "counters": {
+    "tank": [
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 공중까지 올라가 파라를 쫓고 쿼드 캐논 즉발 사격으로 계속 압박합니다"
+     },
+     {
+      "hero": "dva",
+      "reason": "부스터로 파라 높이까지 날아가고 방어 매트릭스로 로켓과 포화를 지웁니다"
+     },
+     {
+      "hero": "domina",
+      "reason": "중거리 즉발 화력이 좋아 공중에 떠 있는 파라를 꾸준히 깎을 수 있습니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "ashe",
+      "reason": "바이퍼 정조준 한 방 피해가 커서 공중에 떠 있는 파라를 두세 발로 잡습니다"
+     },
+     {
+      "hero": "echo",
+      "reason": "비행으로 같은 높이에서 싸우고 점착 폭탄과 광선 집중으로 마무리합니다"
+     },
+     {
+      "hero": "cassidy",
+      "reason": "피스키퍼 즉발 사격에 자력 수류탄 유도까지 있어 공중 파라를 잘 잡습니다"
+     },
+     {
+      "hero": "soldier-76",
+      "reason": "펄스 소총 즉발 연사로 먼 거리 파라를 꾸준히 맞히고 자체 회복도 됩니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "juno",
+      "reason": "글라이드 부츠로 따라붙고 펄사 어뢰 유도로 공중 파라를 확실히 맞힙니다"
+     },
+     {
+      "hero": "jetpack-cat",
+      "reason": "제트팩으로 계속 공중에 머물며 파라와 같은 높이에서 견제할 수 있습니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 충전 즉발 사격이 강해 먼 공중의 파라도 큰 피해를 줍니다"
+     },
+     {
+      "hero": "ana",
+      "reason": "생체 수류탄으로 메르시 치유를 끊고 장거리 사격으로 파라를 압박합니다"
+     }
+    ]
+   }
+  },
+  "freja": {
+   "name": "프레야",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/freja",
+   "counters": {
+    "tank": [
+     {
+      "hero": "dva",
+      "reason": "방어 매트릭스로 폭발 화살을 지우고 부스터로 공중의 프레야를 쫓아갑니다"
+     },
+     {
+      "hero": "zarya",
+      "reason": "방벽 씌우기로 폭발 피해를 받아 내고 에너지를 채워 역으로 압박합니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "실험용 방벽과 키네틱 손아귀로 원거리 화살 견제를 안정적으로 막습니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 후방에 빠르게 파고들어 저격 각을 계속 무너뜨립니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "soldier-76",
+      "reason": "히트스캔 펄스 소총으로 공중에 뜬 프레야를 꾸준히 맞혀 잡아냅니다"
+     },
+     {
+      "hero": "ashe",
+      "reason": "바이퍼 조준 사격의 긴 사거리로 중장거리 대결에서 한 발씩 앞섭니다"
+     },
+     {
+      "hero": "cassidy",
+      "reason": "피스키퍼 히트스캔과 자석 수류탄으로 가까이 온 프레야를 확실히 잡습니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀는 조준이 필요 없어 날아다니는 프레야도 쉽게 녹입니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "메디블라스터 지속 치유와 펄사 어뢰로 폭딜 피해를 빠르게 복구합니다"
+     },
+     {
+      "hero": "illari",
+      "reason": "태양 소총 한 방 피해가 커서 공중 체공 중인 프레야를 바로 위협합니다"
+     }
+    ]
+   }
+  },
+  "hanzo": {
+   "name": "한조",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/hanzo",
+   "counters": {
+    "tank": [
+     {
+      "hero": "zarya",
+      "reason": "입자 방벽과 방벽 씌우기로 폭풍 화살·용의 일격을 받아 에너지로 바꿉니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "파워 블락으로 화살을 막고 로켓 펀치로 후방 한조를 바로 덮칩니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "키네틱 손아귀로 폭풍 화살을 흡수하고 실험용 방벽으로 저격 각을 끊습니다"
+     },
+     {
+      "hero": "wrecking-ball",
+      "reason": "갈고리 고정으로 고지대까지 파고들어 혼자 있는 한조를 흔듭니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "genji",
+      "reason": "튕겨내기로 화살을 되돌리고 질풍참으로 붙어 근거리에서 끝냅니다"
+     },
+     {
+      "hero": "vendetta",
+      "reason": "빠른 돌진으로 거리를 좁혀 근접전에 약한 한조를 압박합니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "땅속 이동으로 화살을 피하며 접근해 근거리 폭발로 마무리합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "mercy",
+      "reason": "수호천사로 움직여 화살을 피하고 원샷당한 아군을 부활로 되살립니다"
+     },
+     {
+      "hero": "lifeweaver",
+      "reason": "구원의 손길로 저격당할 아군을 빼내 한 방 킬을 무효로 만듭니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "공중 기동으로 조준을 흔들고 펄서 어뢰로 아군 체력을 빠르게 채웁니다"
+     }
+    ]
+   }
+  },
+  "hazard": {
+   "name": "해저드",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/hazard",
+   "counters": {
+    "tank": [
+     {
+      "hero": "mauga",
+      "reason": "근접으로 파고드는 해저드를 두 기관총 화력으로 버티며 맞딜에서 이깁니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "키네틱 손아귀로 뼈가시 화력을 흡수하고 강착으로 도약 진입을 끊어 냅니다"
+     },
+     {
+      "hero": "orisa",
+      "reason": "강화로 버티며 에너지 투창으로 도약해 들어온 해저드를 밀어냅니다"
+     },
+     {
+      "hero": "reinhardt",
+      "reason": "방벽 방패로 뼈가시를 막고 근접 망치 싸움에서 화력이 앞섭니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "bastion",
+      "reason": "설정: 강습의 근거리 화력으로 들어오는 해저드를 빠르게 녹입니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑과 과부하로 진입로를 지키며 근접 돌진형 해저드를 꾸준히 깎습니다"
+     },
+     {
+      "hero": "symmetra",
+      "reason": "감시 포탑으로 진입을 늦추고 광자 발사기 충전으로 탱커를 녹입니다"
+     },
+     {
+      "hero": "pharah",
+      "reason": "공중에 떠 있으면 사거리가 짧은 해저드가 손을 쓸 방법이 거의 없습니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 큰 체력을 빠르게 깎고 초월로 궁극기 한타를 버팁니다"
+     },
+     {
+      "hero": "mizuki",
+      "reason": "꾸준한 광역 치유와 견제로 해저드의 근접 압박을 버티게 해 줍니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방패 밀쳐내기와 도리깨로 붙어 오는 해저드를 떼어 내며 아군을 지킵니다"
+     },
+     {
+      "hero": "baptiste",
+      "reason": "불사 장치로 해저드 진입 폭딜을 무효화하고 증폭 매트릭스로 역공합니다"
+     }
+    ]
+   }
+  },
+  "dmon": {
+   "name": "D.Mon",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/dmon",
+   "counters": {
+    "tank": [
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 형태 주먹과 탐식의 소용돌이로 근접 돌진을 그대로 받아칩니다"
+     },
+     {
+      "hero": "roadhog",
+      "reason": "사슬 갈고리로 끌어와 근접 화력을 몰아넣고 숨 돌리기로 버팁니다"
+     },
+     {
+      "hero": "doomfist",
+      "reason": "파워 블록으로 돌진 피해를 받아내고 강화 로켓 펀치로 되받아칩니다"
+     },
+     {
+      "hero": "orisa",
+      "reason": "방어 강화로 진입을 버티고 투창으로 돌진을 끊어냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "pharah",
+      "reason": "공중에서 로켓을 쏘아 근접 난전형 돌격이 손쓰기 어렵게 만듭니다"
+     },
+     {
+      "hero": "torbjorn",
+      "reason": "포탑 설치와 과부하로 돌진 경로에 꾸준한 피해를 쌓습니다"
+     },
+     {
+      "hero": "reaper",
+      "reason": "헬파이어 샷건 근접 화력으로 파고든 탱커를 빠르게 녹입니다"
+     },
+     {
+      "hero": "junkrat",
+      "reason": "강철 덫으로 돌진을 묶고 유탄을 쏟아부어 큰 피해를 줍니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구슬로 받는 피해를 키워 탱커를 빠르게 무너뜨립니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀로 붙은 적을 흡수하고 소멸로 위험을 빠져나갑니다"
+     },
+     {
+      "hero": "juno",
+      "reason": "펄사 어뢰와 하이퍼 링으로 난전 속 아군을 살리고 템포를 올립니다"
+     },
+     {
+      "hero": "brigitte",
+      "reason": "방벽 방패와 도리깨 휘두르기로 근접 진입을 막고 밀어냅니다"
+     }
+    ]
+   }
+  },
+  "dva": {
+   "name": "D.Va",
+   "counterwatch": "https://www.counterwatch.gg/stats/overwatch/counters/dva",
+   "counters": {
+    "tank": [
+     {
+      "hero": "reinhardt",
+      "reason": "화염 강타와 망치는 방어 매트릭스에 막히지 않고 방벽으로 미사일도 받아냅니다"
+     },
+     {
+      "hero": "ramattra",
+      "reason": "네메시스 형태 주먹은 매트릭스로 못 막고 탐식의 소용돌이로 비행도 끊어 냅니다"
+     },
+     {
+      "hero": "sigma",
+      "reason": "운동 에너지 포착으로 미사일을 흡수하고 강착으로 부스터 진입을 끊어 냅니다"
+     }
+    ],
+    "damage": [
+     {
+      "hero": "mei",
+      "reason": "냉각총 빔은 방어 매트릭스에 먹히지 않고 빙벽으로 진입로를 끊어 냅니다"
+     },
+     {
+      "hero": "symmetra",
+      "reason": "광자 발사기 빔은 매트릭스를 무시해 큰 체력의 메카를 빠르게 녹입니다"
+     },
+     {
+      "hero": "venture",
+      "reason": "드릴 돌진과 근접 공격은 매트릭스에 안 막히고 잠복으로 폭탄도 피합니다"
+     }
+    ],
+    "support": [
+     {
+      "hero": "brigitte",
+      "reason": "도리깨와 방패 밀쳐내기로 다이브를 받아치고 방벽으로 미사일을 막아 냅니다"
+     },
+     {
+      "hero": "lucio",
+      "reason": "소리 파동으로 진입한 메카를 밀어내고 속도 증폭으로 다이브를 피합니다"
+     },
+     {
+      "hero": "moira",
+      "reason": "생체 손아귀 빔은 방어 매트릭스에 막히지 않아 꾸준히 피해를 넣습니다"
+     },
+     {
+      "hero": "zenyatta",
+      "reason": "부조화의 구로 큰 체력의 메카를 빠르게 녹이고 초월로 폭탄도 버팁니다"
+     }
+    ]
+   }
+  }
+ }
+}
